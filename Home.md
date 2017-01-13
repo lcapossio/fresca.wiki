@@ -6,7 +6,7 @@ This project aims to develop a temperature controller for beer fermenters (at le
 
 Project parts:  
 * Arduino Mega 2560 or similar (depending on how many fermenters are needed)  
-* LCD Keypad shield (1)  
+* [LCD keypad shield](https://github.com/lcapossio/fresca/wiki/LCD-Keypad-Shield) (1) 
 * DS18B20 digital temperature sensor with OneWire interface (as many as needed)  
 * 7-segment displays (as many as needed)  
 * 5v Relays (as many as needed)  
