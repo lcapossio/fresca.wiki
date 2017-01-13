@@ -1,6 +1,6 @@
 # Welcome to the *fresca* project!  
 
-## == BRIEF DESCRIPTION ==
+## BRIEF DESCRIPTION
 
 This project aims to develop a temperature controller for beer fermenters (at least 8). The controller is based on an Arduino and the DS18B20 digital temperature sensor. It will support setting temperature operating point with hystheresis via an LCD Keypad shield, and support temperature display with additional 7-segment displays for each sensor. The controller will open valves (with relays) carrying cold liquid (water) that will run inside the fermenter through a serpentine coil thus cooling the beer.  
 
