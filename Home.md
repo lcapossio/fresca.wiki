@@ -8,9 +8,10 @@ Project parts:
 * Arduino Mega 2560 or similar (depending on how many fermenters are needed)  
 * [LCD keypad shield](https://github.com/lcapossio/fresca/wiki/LCD-Keypad-Shield) (1) 
 * DS18B20 digital temperature sensor with OneWire interface (as many as needed)  
-* 7-segment displays (as many as needed)  
-* 5v Relays (as many as needed)  
+* 7-segment displays using TM1637 (as many as needed)  
+* Electro-valves (one for each fermenter and one for the main water pump)  
+* 5v Relays (as many as valves)  
 
-All the parts are readily-available arduino parts, so there should be no trouble getting them.  
+All the parts are widely available Arduino parts, so there should be no trouble getting them.  
 
 PD: The project is called 'fresca' in reference to Argentinian slang word used to describe a cold beer! :)  
