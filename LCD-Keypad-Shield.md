@@ -1,3 +1,3 @@
-You can find the LCD shield [here](https://www.dfrobot.com/index.php?route=product/product&product_id=51). In addition to the LCD, the shield contains a keypad for user input. The library for interfacing the LCD is the standard LiquidCrystal from Arduino core.
+This project uses an LCD shield based on the famous Hitachi HD44780 controller. In addition to the LCD, the shield contains a keypad for user input. You can find the shield [here](https://www.dfrobot.com/index.php?route=product/product&product_id=51). The library for interfacing the LCD is the standard LiquidCrystal from Arduino core.
 
 The keypad is interfaced using one analog pin, each keypress is mapped to an analog value.
