@@ -1,0 +1,1 @@
+Temperature for each sensor is also displayed on a 4-digit 7-segment display, controlled by TM1637 chip.
